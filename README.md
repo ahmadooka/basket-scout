@@ -1,3 +1,3 @@
-# hackathon-vegas
+# basket-scout
 
-Workspace repo for the hackathon Vegas project.
+Workspace repo for the basket-scout project.
