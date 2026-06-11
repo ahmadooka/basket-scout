@@ -1,0 +1,9 @@
+.secrets/
+.gh-config/
+.repo-git/
+.agents/
+.codex/
+bin/
+*.key
+*.pem
+*token*
